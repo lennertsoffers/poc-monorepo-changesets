@@ -1,0 +1,8 @@
+{
+  "name": "@monorepo-changesets/app-1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  },
+  "packageManager": "pnpm@10.13.1"
+}
